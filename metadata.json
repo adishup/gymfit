@@ -1,0 +1,5 @@
+{
+  "name": "Jordan - Gym Coordinator",
+  "description": "A high-energy AI fitness coach to help you register for the gym.",
+  "requestFramePermissions": ["microphone"]
+}
